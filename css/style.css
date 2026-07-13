@@ -1,0 +1,29 @@
+ body {
+        background-color: black;
+        color:white;
+        text-align: center;
+    }
+.Header {
+    text-align: right;
+    color: blueviolet;
+    text-decoration: 30px;
+    font-size: 60px;
+}
+#header2 {
+    text-align: left;
+    color: red;
+    font-size: 40px;
+}
+
+.p {
+    text-align: center;
+    color:white;
+  font-family: "Playwrite DE LA", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.img {
+    text-align:center;
+    border-radius: 50%;
+}
